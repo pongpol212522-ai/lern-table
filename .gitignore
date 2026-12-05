@@ -1,0 +1,20 @@
+# Dependencies
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment variables & sensitive local notes
+.env
+.env.*
+!.env.example
+github.md
+firebase.md
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.log
